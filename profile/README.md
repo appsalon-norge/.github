@@ -8,4 +8,4 @@
 
 <p>We specialize in Shopify and Shopify Plus, and see the platform as part of a broader commerce architecture, working alongside ERP, PIM, POS, warehouse, logistics, accounting, customer service and marketing systems.</p>
 
-p>Our clients rely on us as a technical partner for architecture, integrations and continuous development. We combine deep Shopify expertise with a practical understanding of how technology and commerce work together.</p>
+<p>Our clients rely on us as a technical partner for architecture, integrations and continuous development. We combine deep Shopify expertise with a practical understanding of how technology and commerce work together.</p>
